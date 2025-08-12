@@ -1,0 +1,8 @@
+__pycache__/
+.env
+data/*
+!data/.gitkeep
+logs/*
+!logs/.gitkeep
+*.stderr
+*.stdout
